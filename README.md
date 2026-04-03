@@ -3,10 +3,10 @@
 
 ### 🚀 Features
 
-✅ Add Todo
-✅ Edit Todo
-✅ Delete Todo
-✅ Save data Using File Handling
+- ✅ Add Todo
+- ✅ Edit Todo
+- ✅ Delete Todo
+- ✅ Save data Using File Handling
 
 ---
 
